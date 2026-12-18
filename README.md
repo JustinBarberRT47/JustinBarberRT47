@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hello there, I'm JustinBarberRT47
 
-<!--
-**JustinBarberRT47/JustinBarberRT47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning by breaking. Full-stack developer.
 
-Here are some ideas to get you started:
+I'm a full-stack developer. Creating with code. Writing from Kharkiv, Ukraine.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 🔭 Currently building a weekend experiment
+- ⚡ Loves football
+- 💬 Ask me about testing
+- 🌱 Learning Vietnamese and Spanish
+
+## Right now
+
+- 🧪 Exploring debugging
+- 📚 Learning Python and Lua
+
+## Fun fact
+
+- ⚡ I enjoy reading other people's dotfiles.
+
+## Things I'm into
+
+- Python
+- type systems
